@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Admission Form</title>
+</head>
+
+<body style="font-family: Arial; background: linear-gradient(to right, #4facfe, #00f2fe);">
+
+    <h2 align="center" style="color: white;">College Admission Form</h2>
+
+    <form style="background: white; width: 350px; margin: auto; padding: 20px; border-radius: 10px;">
+
+        <label>Full Name:</label><br>
+        <input type="text" name="name" required style="width:100%; padding:8px;"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required style="width:100%; padding:8px;"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="tel" name="phone" required style="width:100%; padding:8px;"><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob" required style="width:100%; padding:8px;"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other<br><br>
+
+        <label>Course:</label><br>
+        <select name="course" style="width:100%; padding:8px;">
+            <option>Select Course</option>
+            <option>Artificial Intelligence And Data Science</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>EXTC</option>
+        </select><br><br>
+
+        <label>Address:</label><br>
+        <textarea rows="3" style="width:100%; padding:8px;"></textarea><br><br>
+
+        <input type="submit" value="Submit" 
+        style="width:100%; padding:10px; background:#4facfe; color:white; border:none; border-radius:5px;">
+
+        <br><br>
+
+        <input type="reset" value="Reset" 
+        style="width:100%; padding:10px; background:#00c6ff; color:white; border:none; border-radius:5px;">
+
+    </form>
+
+</body>
+</html>
